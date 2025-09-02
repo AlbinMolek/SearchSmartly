@@ -1,0 +1,6 @@
+Django>=5.2.5
+pandas>=2.0.0  # For ultra-fast CSV parsing
+
+# Optional for better performance and features
+# Uncomment these if you want to use them:
+# psycopg2-binary>=2.9.0  # For PostgreSQL
