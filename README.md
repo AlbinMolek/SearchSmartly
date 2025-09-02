@@ -36,7 +36,7 @@ python manage.py createsuperuser
 
 ### Importing Data
 
-The files should be in ```sample_data/``` folder, json and xml file that you shared with me already are there, but csv file is not there because i coudln't upload that because that is exceeded file size limit of github
+The files should be in ```sample_data/``` folder, the fiels that you shared with me are not there because i coudln't upload these because these are exceeded file size limit of github
 
 ```bash
 # Basic import (uses PANDAS-DIRECT mode by default for fast processing)
